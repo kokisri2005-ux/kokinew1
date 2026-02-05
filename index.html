@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Cloud Database</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Database (Cloud)</h2>
+
+<input type="text" id="name" placeholder="Enter Name"><br><br>
+<input type="text" id="roll" placeholder="Enter Roll No"><br><br>
+<input type="text" id="dept" placeholder="Enter Department"><br><br>
+
+<button onclick="addStudent()">Add Student</button>
+
+<h3>Student List</h3>
+<ul id="list"></ul>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
